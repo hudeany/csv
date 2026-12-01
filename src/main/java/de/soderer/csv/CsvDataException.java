@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 /**
  * Exception signaling invalid CSV data, carrying the number of the line in which the error was

@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 import java.io.BufferedWriter;
 import java.io.ByteArrayOutputStream;
@@ -11,8 +11,8 @@ import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
 import java.util.List;
 
-import de.soderer.utilities.csv.CsvFormat.QuoteMode;
-import de.soderer.utilities.csv.utilities.Utilities;
+import de.soderer.csv.CsvFormat.QuoteMode;
+import de.soderer.csv.utilities.Utilities;
 
 /**
  * Writer for CSV data to an output stream.

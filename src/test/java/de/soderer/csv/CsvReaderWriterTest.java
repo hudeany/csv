@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -21,7 +21,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
-import de.soderer.utilities.csv.CsvFormat.QuoteMode;
+import de.soderer.csv.CsvFormat.QuoteMode;
 
 public class CsvReaderWriterTest {
 

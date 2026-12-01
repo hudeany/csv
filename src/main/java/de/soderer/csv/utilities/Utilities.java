@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv.utilities;
+package de.soderer.csv.utilities;
 
 /**
  * Text helper methods for the CSV library.

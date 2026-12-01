@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv.utilities;
+package de.soderer.csv.utilities;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;

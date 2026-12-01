@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
@@ -10,9 +10,9 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import de.soderer.utilities.csv.CsvFormat.QuoteMode;
-import de.soderer.utilities.csv.utilities.BasicReader;
-import de.soderer.utilities.csv.utilities.Utilities;
+import de.soderer.csv.CsvFormat.QuoteMode;
+import de.soderer.csv.utilities.BasicReader;
+import de.soderer.csv.utilities.Utilities;
 
 /**
  * Reader for CSV data from an input stream.

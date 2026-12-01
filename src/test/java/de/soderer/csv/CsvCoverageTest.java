@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -19,7 +19,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
-import de.soderer.utilities.csv.CsvFormat.QuoteMode;
+import de.soderer.csv.CsvFormat.QuoteMode;
 
 /**
  * Covers configuration checks of {@link CsvFormat}, the error cases and options of

@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;

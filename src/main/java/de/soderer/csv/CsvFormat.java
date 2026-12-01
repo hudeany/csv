@@ -1,4 +1,4 @@
-package de.soderer.utilities.csv;
+package de.soderer.csv;
 
 /**
  * Definition of a CSV data format, used by {@link CsvReader} and {@link CsvWriter}.
